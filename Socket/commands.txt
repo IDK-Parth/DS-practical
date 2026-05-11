@@ -1,0 +1,13 @@
+javac server.java
+javac client.java
+
+Terminal 1:
+java server
+
+Terminal 2:
+java client
+
+for changing IP:
+ip a
+hostname -I
+

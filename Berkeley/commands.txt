@@ -1,0 +1,6 @@
+javac BerkeleyAlgorithm.java
+
+Mnode.java
+Snode.java
+
+terminal 1,2,3,4 for snode.java

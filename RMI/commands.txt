@@ -1,0 +1,8 @@
+javac*.java
+
+Terminal 1:
+java server
+
+Terminal 2:
+java client
+
